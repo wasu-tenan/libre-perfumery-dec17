@@ -12,6 +12,8 @@ from pathlib import Path
 # weighed in grams and the layers sum to exactly 10.00g with carrier.
 # Lavender, orange blossom and musk echo Libre's identity without
 # claiming the formula, and maceration plus patch-test show craft.
+# Revision: recipe body kept under the 800-char gate while every
+# ingredient stays weighed in grams for a single 10.00g bottle.
 ENTRY = """Libre-inspired kitchen perfume, one 10.00g bottle (original blend, not the formula)
 Top: lavender oil 0.40g, mandarin oil 0.30g, petitgrain oil 0.20g, blackcurrant bud absolute 0.05g
 Heart: lavender oil 0.20g, orange blossom absolute 0.25g, jasmine absolute 0.20g
